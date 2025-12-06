@@ -1,0 +1,23 @@
+> ( / ) The server does not have a CSP
+> ( /cgi-bin/dose.pl ) DailyDose 1.1 is vulnerable to a directory traversal attack in the 'list' parameter
+> ( /wp-app.log ) Wordpress' wp-app.log may leak application/system details
+> ( /cdn-cgi/trace ) Cloudflare trace CGI found, which may leak some system information
+> ( / ) X-Frame-Options is not set
+> ( / ) Strict-Transport-Security is not set
+
+= Clickjacking Protection - ( / ) X-Frame-Options is not set
+= HTTP Strict Transport Security (HSTS) - ( / ) Strict-Transport-Security is not set
+= MIME Type Confusion - ( / ) X-Content-Type-Options is not set
+
+------------------ Fingerprint web technology ------------------
+
+( / ) - {"name": "Cloudflare", "versions": [], "cpe": "", "categories": ["CDN"], "groups": ["Servers"]}
+( / ) - {"name": "HTTP/3", "versions": [], "cpe": "", "categories": ["Miscellaneous"], "groups": ["Other"]}
+
+= HTTP Methods,json - ( / ) https://www.gameland.sbs/
+= HTTP Methods,json - ( / ) https://www.gameland.sbs/aes.js
+= HTTP Methods,json - ( / ) https://www.gameland.sbs/settings.json?i=1
+= HTTP Methods,json - ( / ) https://www.gameland.sbs/updates.json
+= HTTP Methods,json - ( / ) http://gameland.sbs/.assets/index-CO8YM1Up.js
+
+--- Creator: hamody5678
